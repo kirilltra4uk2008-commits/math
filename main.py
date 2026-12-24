@@ -1,6 +1,7 @@
 import turtle
 # ВОТ ТУТ МЫ ИМПОРТИРУЕМ ТВОЙ ФАЙЛ!
 from friend_code import calculate_friend_cos
+from math_module import calculate_trig
 # 1. Получаем математику из нашего файла
 sin_60, cos_60, sum_sq = calculate_trig(60)
 sin_45, cos_45, _ = calculate_trig(45)
